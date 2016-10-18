@@ -1,2 +1,1 @@
-#Imagin.Common
 ###(under construction)
