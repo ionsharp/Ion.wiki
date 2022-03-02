@@ -1,4 +1,3 @@
-# Getting started
 To get started, [download the source on GitHub](https://github.com/imagin-tech/Imagin.NET) or [head over to nuget](https://www.nuget.org/packages/Imagin.Common/).
 ## Install
 ### Install with binaries
