@@ -1,4 +1,4 @@
-Dependencies are located in the [Libary](https://github.com/imagin-tech/Imagin.NET/tree/master/Library) folder. These may be referenced by any number of projects (excluding `Imagin.Common.dll`).
+Dependencies are located in the [Libary](https://github.com/imagin-tech/Imagin.NET/tree/master/Library) folder. These may be referenced by any number of projects (excluding `Imagin.Common.dll` and `MasterVolume.dll`).
   Name  |  Version  |
 --------|-----------|
 [GongSolutions.WPF.DragDrop](https://github.com/punker76/gong-wpf-dragdrop) | 1.1 | 
